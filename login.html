@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin sign in | Special Healthcare Ghana Ltd</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/icon.png">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <div id="loader" aria-hidden="true"><img src="images/icon.png" alt=""></div>
+  <main>
+    <div class="login">
+      <div class="panel">
+        <img src="images/logo.png" alt="Special Healthcare Ghana Ltd" width="190">
+        <h1>Admin sign in</h1>
+        <p>Manage jobs and applications.</p>
+        <form id="loginForm">
+          <label>Username<input name="username" autocomplete="username" autocapitalize="none" required></label>
+          <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+          <button class="btn"><i data-lucide="log-in" aria-hidden="true"></i> Sign in</button>
+          <p role="status"></p>
+        </form>
+        <a href="index.html"><i data-lucide="arrow-left" aria-hidden="true"></i> Back to website</a>
+      </div>
+    </div>
+  </main>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="config.js"></script>
+  <script src="starter.js"></script>
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

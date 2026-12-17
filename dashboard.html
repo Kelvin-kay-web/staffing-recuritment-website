@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-GH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin dashboard | Special Healthcare Ghana Ltd</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/icon.png">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <div id="loader" aria-hidden="true"><img src="images/icon.png" alt=""></div>
+  <div class="dash">
+    <aside>
+      <img src="images/logo.png" alt="Special Healthcare Ghana Ltd" width="190">
+      <div class="tabs">
+        <button data-tab="Overview"><i data-lucide="layout-dashboard" aria-hidden="true"></i> Overview</button>
+        <button data-tab="Jobs"><i data-lucide="briefcase" aria-hidden="true"></i> Jobs</button>
+        <button data-tab="Applications"><i data-lucide="file-text" aria-hidden="true"></i> Applications</button>
+        <button data-tab="Enquiries"><i data-lucide="mail" aria-hidden="true"></i> Enquiries</button>
+        <button data-tab="Settings"><i data-lucide="settings" aria-hidden="true"></i> Settings</button>
+      </div>
+      <div class="side">
+        <a href="index.html"><i data-lucide="external-link" aria-hidden="true"></i> View website</a>
+        <button id="logout"><i data-lucide="log-out" aria-hidden="true"></i> Log out</button>
+      </div>
+    </aside>
+    <main id="dash">Loading…</main>
+  </div>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="config.js"></script>
+  <script src="starter.js"></script>
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
